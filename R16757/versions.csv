@@ -1,0 +1,2 @@
+﻿build_id,scene_id,summary,sha256_server_null_client,os,browser,automation,server
+RP-1.1.0+28,reef-06,四片珊瑚拼图，交棒及重连,52639fa1ecf918425fb47d9e5b2b55bbb0bc7ae4f46b513683f9d8f58643dfb2,Windows 10.0.19045 x64,Chrome 159.0.8154.113,Playwright 1.62.1 / Node v24.24.0,Python 3.12.16 / websockets 15.0.1

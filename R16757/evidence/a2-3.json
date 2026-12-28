@@ -1,0 +1,328 @@
+{
+  "room": "a2-3",
+  "keys": "APPB",
+  "server": [
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "a2-3-01",
+      "room": "a2-3",
+      "seq": 1,
+      "server_ms": 1798439643244,
+      "actor": "B",
+      "key": "join",
+      "owner": "A",
+      "placed": [],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "两人到齐，A 先手"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "a2-3-02",
+      "room": "a2-3",
+      "seq": 2,
+      "server_ms": 1798439643303,
+      "actor": "A",
+      "key": "place",
+      "owner": "A",
+      "placed": [
+        "A"
+      ],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "嵌入成功"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "a2-3-03",
+      "room": "a2-3",
+      "seq": 3,
+      "server_ms": 1798439643354,
+      "actor": "A",
+      "key": "pass",
+      "owner": "B",
+      "placed": [
+        "A"
+      ],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "交棒成功"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "a2-3-04",
+      "room": "a2-3",
+      "seq": 4,
+      "server_ms": 1798439643422,
+      "actor": "A",
+      "key": "pass",
+      "owner": "B",
+      "placed": [
+        "A"
+      ],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "请等待对方交棒"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "a2-3-05",
+      "room": "a2-3",
+      "seq": 5,
+      "server_ms": 1798439643537,
+      "actor": "B",
+      "key": "place",
+      "owner": "B",
+      "placed": [
+        "A",
+        "B"
+      ],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "嵌入成功"
+    }
+  ],
+  "clients": {
+    "A": [
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-01",
+        "room": "a2-3",
+        "seq": 1,
+        "server_ms": 1798439643244,
+        "actor": "B",
+        "key": "join",
+        "owner": "A",
+        "placed": [],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "两人到齐，A 先手",
+        "viewer": "A",
+        "received_ms": 1798439643246
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-02",
+        "room": "a2-3",
+        "seq": 2,
+        "server_ms": 1798439643303,
+        "actor": "A",
+        "key": "place",
+        "owner": "A",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "嵌入成功",
+        "viewer": "A",
+        "received_ms": 1798439643306
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-03",
+        "room": "a2-3",
+        "seq": 3,
+        "server_ms": 1798439643354,
+        "actor": "A",
+        "key": "pass",
+        "owner": "B",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "交棒成功",
+        "viewer": "A",
+        "received_ms": 1798439643355
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-04",
+        "room": "a2-3",
+        "seq": 4,
+        "server_ms": 1798439643422,
+        "actor": "A",
+        "key": "pass",
+        "owner": "B",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "请等待对方交棒",
+        "viewer": "A",
+        "received_ms": 1798439643423
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-05",
+        "room": "a2-3",
+        "seq": 5,
+        "server_ms": 1798439643537,
+        "actor": "B",
+        "key": "place",
+        "owner": "B",
+        "placed": [
+          "A",
+          "B"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "嵌入成功",
+        "viewer": "A",
+        "received_ms": 1798439643539
+      }
+    ],
+    "B": [
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-01",
+        "room": "a2-3",
+        "seq": 1,
+        "server_ms": 1798439643244,
+        "actor": "B",
+        "key": "join",
+        "owner": "A",
+        "placed": [],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "两人到齐，A 先手",
+        "viewer": "B",
+        "received_ms": 1798439643252
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-02",
+        "room": "a2-3",
+        "seq": 2,
+        "server_ms": 1798439643303,
+        "actor": "A",
+        "key": "place",
+        "owner": "A",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "嵌入成功",
+        "viewer": "B",
+        "received_ms": 1798439643306
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-03",
+        "room": "a2-3",
+        "seq": 3,
+        "server_ms": 1798439643354,
+        "actor": "A",
+        "key": "pass",
+        "owner": "B",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "交棒成功",
+        "viewer": "B",
+        "received_ms": 1798439643355
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-04",
+        "room": "a2-3",
+        "seq": 4,
+        "server_ms": 1798439643422,
+        "actor": "A",
+        "key": "pass",
+        "owner": "B",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "请等待对方交棒",
+        "viewer": "B",
+        "received_ms": 1798439643423
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "a2-3-05",
+        "room": "a2-3",
+        "seq": 5,
+        "server_ms": 1798439643537,
+        "actor": "B",
+        "key": "place",
+        "owner": "B",
+        "placed": [
+          "A",
+          "B"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "嵌入成功",
+        "viewer": "B",
+        "received_ms": 1798439643542
+      }
+    ]
+  },
+  "shots": {
+    "a2-3-03": {
+      "A": "a2-3-03-A.png",
+      "B": "a2-3-03-B.png"
+    },
+    "a2-3-04": {
+      "A": "a2-3-04-A.png",
+      "B": "a2-3-04-B.png"
+    },
+    "a2-3-05": {
+      "A": "a2-3-05-A.png",
+      "B": "a2-3-05-B.png"
+    }
+  }
+}

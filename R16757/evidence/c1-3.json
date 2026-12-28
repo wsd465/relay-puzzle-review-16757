@@ -1,0 +1,348 @@
+{
+  "room": "c1-3",
+  "keys": "AxBXA",
+  "server": [
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "c1-3-01",
+      "room": "c1-3",
+      "seq": 1,
+      "server_ms": 1798439646185,
+      "actor": "B",
+      "key": "join",
+      "owner": "A",
+      "placed": [],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "两人到齐，A 先手"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "c1-3-02",
+      "room": "c1-3",
+      "seq": 2,
+      "server_ms": 1798439646248,
+      "actor": "A",
+      "key": "place",
+      "owner": "A",
+      "placed": [
+        "A"
+      ],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "嵌入成功"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "c1-3-03",
+      "room": "c1-3",
+      "seq": 3,
+      "server_ms": 1798439646267,
+      "actor": "A",
+      "key": "drop",
+      "owner": "B",
+      "placed": [
+        "A"
+      ],
+      "online": [
+        "B"
+      ],
+      "outcome": "持棒人离线，操作权已转交"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "c1-3-04",
+      "room": "c1-3",
+      "seq": 4,
+      "server_ms": 1798439646332,
+      "actor": "B",
+      "key": "place",
+      "owner": "B",
+      "placed": [
+        "A",
+        "B"
+      ],
+      "online": [
+        "B"
+      ],
+      "outcome": "嵌入成功"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "c1-3-05",
+      "room": "c1-3",
+      "seq": 5,
+      "server_ms": 1798439646414,
+      "actor": "A",
+      "key": "join",
+      "owner": "B",
+      "placed": [
+        "A",
+        "B"
+      ],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "已重连，保留当前持棒人"
+    },
+    {
+      "build_id": "RP-1.1.0+28",
+      "scene_id": "reef-06",
+      "event_id": "c1-3-06",
+      "room": "c1-3",
+      "seq": 6,
+      "server_ms": 1798439646528,
+      "actor": "A",
+      "key": "place",
+      "owner": "B",
+      "placed": [
+        "A",
+        "B"
+      ],
+      "online": [
+        "A",
+        "B"
+      ],
+      "outcome": "请等待对方交棒"
+    }
+  ],
+  "clients": {
+    "A": [
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-01",
+        "room": "c1-3",
+        "seq": 1,
+        "server_ms": 1798439646185,
+        "actor": "B",
+        "key": "join",
+        "owner": "A",
+        "placed": [],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "两人到齐，A 先手",
+        "viewer": "A",
+        "received_ms": 1798439646187
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-02",
+        "room": "c1-3",
+        "seq": 2,
+        "server_ms": 1798439646248,
+        "actor": "A",
+        "key": "place",
+        "owner": "A",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "嵌入成功",
+        "viewer": "A",
+        "received_ms": 1798439646251
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-05",
+        "room": "c1-3",
+        "seq": 5,
+        "server_ms": 1798439646414,
+        "actor": "A",
+        "key": "join",
+        "owner": "B",
+        "placed": [
+          "A",
+          "B"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "已重连，保留当前持棒人",
+        "viewer": "A",
+        "received_ms": 1798439646415
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-06",
+        "room": "c1-3",
+        "seq": 6,
+        "server_ms": 1798439646528,
+        "actor": "A",
+        "key": "place",
+        "owner": "B",
+        "placed": [
+          "A",
+          "B"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "请等待对方交棒",
+        "viewer": "A",
+        "received_ms": 1798439646530
+      }
+    ],
+    "B": [
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-01",
+        "room": "c1-3",
+        "seq": 1,
+        "server_ms": 1798439646185,
+        "actor": "B",
+        "key": "join",
+        "owner": "A",
+        "placed": [],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "两人到齐，A 先手",
+        "viewer": "B",
+        "received_ms": 1798439646201
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-02",
+        "room": "c1-3",
+        "seq": 2,
+        "server_ms": 1798439646248,
+        "actor": "A",
+        "key": "place",
+        "owner": "A",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "嵌入成功",
+        "viewer": "B",
+        "received_ms": 1798439646251
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-03",
+        "room": "c1-3",
+        "seq": 3,
+        "server_ms": 1798439646267,
+        "actor": "A",
+        "key": "drop",
+        "owner": "B",
+        "placed": [
+          "A"
+        ],
+        "online": [
+          "B"
+        ],
+        "outcome": "持棒人离线，操作权已转交",
+        "viewer": "B",
+        "received_ms": 1798439646268
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-04",
+        "room": "c1-3",
+        "seq": 4,
+        "server_ms": 1798439646332,
+        "actor": "B",
+        "key": "place",
+        "owner": "B",
+        "placed": [
+          "A",
+          "B"
+        ],
+        "online": [
+          "B"
+        ],
+        "outcome": "嵌入成功",
+        "viewer": "B",
+        "received_ms": 1798439646334
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-05",
+        "room": "c1-3",
+        "seq": 5,
+        "server_ms": 1798439646414,
+        "actor": "A",
+        "key": "join",
+        "owner": "B",
+        "placed": [
+          "A",
+          "B"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "已重连，保留当前持棒人",
+        "viewer": "B",
+        "received_ms": 1798439646415
+      },
+      {
+        "build_id": "RP-1.1.0+28",
+        "scene_id": "reef-06",
+        "event_id": "c1-3-06",
+        "room": "c1-3",
+        "seq": 6,
+        "server_ms": 1798439646528,
+        "actor": "A",
+        "key": "place",
+        "owner": "B",
+        "placed": [
+          "A",
+          "B"
+        ],
+        "online": [
+          "A",
+          "B"
+        ],
+        "outcome": "请等待对方交棒",
+        "viewer": "B",
+        "received_ms": 1798439646530
+      }
+    ]
+  },
+  "shots": {
+    "c1-3-04": {
+      "A": "c1-3-04-A.png",
+      "B": "c1-3-04-B.png"
+    },
+    "c1-3-05": {
+      "A": "c1-3-05-A.png",
+      "B": "c1-3-05-B.png"
+    },
+    "c1-3-06": {
+      "A": "c1-3-06-A.png",
+      "B": "c1-3-06-B.png"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+﻿review_id,room,initial,actions,expected,observed,runs,evidence
+R01,a1-1,A 持棒，0/4，AB 在线,APAB,B / AB,B 持棒，落子 AB,3/3,evidence/a1-1.json
+R01,a1-2,A 持棒，0/4，AB 在线,APAB,B / AB,B 持棒，落子 AB,3/3,evidence/a1-2.json
+R01,a1-3,A 持棒，0/4，AB 在线,APAB,B / AB,B 持棒，落子 AB,3/3,evidence/a1-3.json
+R02,a2-1,A 持棒，0/4，AB 在线,APPB,B / AB,B 持棒，落子 AB,3/3,evidence/a2-1.json
+R02,a2-2,A 持棒，0/4，AB 在线,APPB,B / AB,B 持棒，落子 AB,3/3,evidence/a2-2.json
+R02,a2-3,A 持棒，0/4，AB 在线,APPB,B / AB,B 持棒，落子 AB,3/3,evidence/a2-3.json
+R03,b1-1,A 持棒，0/4，AB 在线,APyA,A / AA,A 持棒，落子 AA,3/3,evidence/b1-1.json
+R03,b1-2,A 持棒，0/4，AB 在线,APyA,A / AA,A 持棒，落子 AA,3/3,evidence/b1-2.json
+R03,b1-3,A 持棒，0/4，AB 在线,APyA,A / AA,A 持棒，落子 AA,3/3,evidence/b1-3.json
+R04,b2-1,A 持棒，0/4，AB 在线,APxB,B / AB,B 持棒，落子 AB,3/3,evidence/b2-1.json
+R04,b2-2,A 持棒，0/4，AB 在线,APxB,B / AB,B 持棒，落子 AB,3/3,evidence/b2-2.json
+R04,b2-3,A 持棒，0/4，AB 在线,APxB,B / AB,B 持棒，落子 AB,3/3,evidence/b2-3.json
+R05,c1-1,A 持棒，0/4，AB 在线,AxBXA,B / AB,B 持棒，落子 AB,3/3,evidence/c1-1.json
+R05,c1-2,A 持棒，0/4，AB 在线,AxBXA,B / AB,B 持棒，落子 AB,3/3,evidence/c1-2.json
+R05,c1-3,A 持棒，0/4，AB 在线,AxBXA,B / AB,B 持棒，落子 AB,3/3,evidence/c1-3.json
+R06,c2-1,A 持棒，0/4，AB 在线,AxBXB,B / ABB,B 持棒，落子 ABB,3/3,evidence/c2-1.json
+R06,c2-2,A 持棒，0/4，AB 在线,AxBXB,B / ABB,B 持棒，落子 ABB,3/3,evidence/c2-2.json
+R06,c2-3,A 持棒，0/4，AB 在线,AxBXB,B / ABB,B 持棒，落子 ABB,3/3,evidence/c2-3.json
+R07,d1-1,A 持棒，0/4，AB 在线,AyAYA,A / AAA,A 持棒，落子 AAA,3/3,evidence/d1-1.json
+R07,d1-2,A 持棒，0/4，AB 在线,AyAYA,A / AAA,A 持棒，落子 AAA,3/3,evidence/d1-2.json
+R07,d1-3,A 持棒，0/4，AB 在线,AyAYA,A / AAA,A 持棒，落子 AAA,3/3,evidence/d1-3.json
+R08,d2-1,A 持棒，0/4，AB 在线,AyPYB,A / A,A 持棒，落子 A,3/3,evidence/d2-1.json
+R08,d2-2,A 持棒，0/4，AB 在线,AyPYB,A / A,A 持棒，落子 A,3/3,evidence/d2-2.json
+R08,d2-3,A 持棒，0/4，AB 在线,AyPYB,A / A,A 持棒，落子 A,3/3,evidence/d2-3.json
